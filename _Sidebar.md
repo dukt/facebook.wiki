@@ -1,3 +1,0 @@
-- [Introduction](./)
-- [Requirements](requirements)
-- [Configuration](configuration)
