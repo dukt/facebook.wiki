@@ -1,1 +1,1 @@
-Welcome to the facebook-private wiki!
+Facebook Insights widget for the dashboard.
