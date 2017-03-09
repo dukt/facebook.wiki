@@ -24,13 +24,13 @@ Whether request to APIs should be cached or not.
 
 OAuth client ID.
 
-    'oauthClientId' => null,
+    'oauthClientId' => '12345',
 
 ## oauthClientSecret
 
 OAuth client secret.
 
-    'oauthClientSecret' => null,
+    'oauthClientSecret' => 'abcdefghijkl,
 
 ## oauthAuthorizationOptions
 
