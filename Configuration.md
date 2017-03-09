@@ -4,13 +4,7 @@ Facebook comes with a bunch of config settings that give you control over variou
 
 Graph API version used to request the Facebook API.
 
-    'apiVersion' => 'v2.7',
-
-## enableCache
-
-Whether request to APIs should be cached or not.
-
-    'enableCache' => true,
+    'apiVersion' => 'v2.8',
 
 ## cacheDuration
 
@@ -20,14 +14,32 @@ See [http://www.php.net/manual/en/dateinterval.construct.php](http://www.php.net
 
     'cacheDuration' => 'PT1H',
 
-## oauthScope
+## enableCache
 
-OAuth scope.
+Whether request to APIs should be cached or not.
 
-    'oauthScope' => ['public_profile', 'manage_pages', 'read_insights'],
+    'enableCache' => true,
+
+## oauthClientId
+
+OAuth client ID.
+
+    'oauthClientId' => null,
+
+## oauthClientSecret
+
+OAuth client secret.
+
+    'oauthClientSecret' => null,
 
 ## oauthAuthorizationOptions
 
 OAuth authorization options.
 
     'oauthAuthorizationOptions' => [],
+
+## oauthScope
+
+OAuth scope.
+
+    'oauthScope' => ['public_profile', 'manage_pages', 'read_insights'],
