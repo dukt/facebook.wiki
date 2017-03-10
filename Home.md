@@ -1,1 +1,1 @@
-Facebook Insights widget for the dashboard.
+Documentation for Facebook 2.0 is in progress.
