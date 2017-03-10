@@ -20,23 +20,23 @@ Whether request to APIs should be cached or not.
 
     'enableCache' => true,
 
-## oauthClientId
-
-OAuth client ID.
-
-    'oauthClientId' => '12345',
-
-## oauthClientSecret
-
-OAuth client secret.
-
-    'oauthClientSecret' => 'abcdefghijkl,
-
 ## oauthAuthorizationOptions
 
 OAuth authorization options.
 
     'oauthAuthorizationOptions' => [],
+
+## oauthClientId
+
+OAuth client ID.
+
+    'oauthClientId' => 'YOUR_CLIENT_ID',
+
+## oauthClientSecret
+
+OAuth client secret.
+
+    'oauthClientSecret' => 'YOUR_CLIENT_SECRET',
 
 ## oauthScope
 
