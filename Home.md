@@ -1,4 +1,4 @@
-Documentation for Facebook 2.0 is in progress.
+Documentation for Facebook 2.0 is in progress:
 
 - [Requirements](requirements)
 - [Installation](installation)
