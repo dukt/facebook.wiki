@@ -1,6 +1,7 @@
-Documentation for Facebook 2.0 is in progress:
+# Facebook plugin for Craft CMS
 
-- [Requirements](requirements)
-- [Installation](installation)
-- [Configuration](configuration)
-- [Widget](widget)
+Facebook Insights widget for Craft’s dashboard.
+
+## Features
+
+- Facebook Insights dashboard widget
