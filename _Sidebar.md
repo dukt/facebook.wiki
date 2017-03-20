@@ -1,5 +1,6 @@
 ### Getting Started
 
+- [Introduction](.)
 - [Requirements](requirements)
 - [Installation](installation)
 - [Configuration](configuration)
